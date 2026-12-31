@@ -1,5 +1,5 @@
 // Замени значение в кавычках на свой подарочный код.
-const giftCode = "ПРИМЕР-2027";
+const giftCode = "8YK9-D96E-7Z8";
 
 const slot = document.querySelector(".gift-slot");
 const button = slot.querySelector(".open-gift");
