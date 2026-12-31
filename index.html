@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffe9d4">
+  <title>С Новым Годом, Эля!</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <header class="greeting">
+      <div class="ornament" aria-hidden="true">✦</div>
+      <h1>С Новым Годом, <em>Эля!</em></h1>
+    </header>
+
+    <div class="picture" aria-hidden="true">
+      <img src="./holiday-tree.jpg" alt="" width="1024" height="1024">
+    </div>
+
+    <div class="message">
+      <p>Пусть новый год принесёт тебе больше радостей. И пусть сбудется то, чего тебе хочется больше всего!</p>
+      <div class="gift-slot" hidden>
+        <button class="open-gift" type="button" aria-controls="gift">
+          <span class="gift-icon" aria-hidden="true"></span>
+          Открыть подарок
+        </button>
+        <section class="gift" id="gift" aria-labelledby="gift-title" tabindex="-1" hidden>
+          <h2 id="gift-title">Твой подарочек</h2>
+          <code id="gift-code"></code>
+        </section>
+      </div>
+      <noscript><p>Чтобы открыть подарок, включи JavaScript.</p></noscript>
+    </div>
+  </main>
+</body>
+</html>
